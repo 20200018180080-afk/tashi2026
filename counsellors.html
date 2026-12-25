@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Counsellors | Eirene</title>
+
+    <link rel="stylesheet" href="t.css">
+    <link rel="stylesheet" href="counsellors.css">
+</head>
+
+<body>
+
+    
+    <header>
+
+        <div class="logo">
+            <img src="images/images (1).png"
+                 alt="Eirene logo">
+            <span>Eirene</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+            <a href="community.html">Community</a>
+            <a href="counsellors.html" class="active">Counsellors</a>
+            <a href="donation.html">Donations</a>
+            <details class="settings-menu">
+        <summary class="settings">⚙ Settings</summary>
+
+        <div class="settings-content">
+            <h2>Settings</h2>
+
+            <h3>Background Music</h3>
+            <audio controls loop>
+                <source src="./bg.mp3" type="audio/mpeg">
+            </audio>
+
+            <hr>
+
+            <h3>Appearance</h3>
+            
+        <div class="language-setting">
+        <label for="language"> Language:</label>
+        <select id="language" onchange="changeLanguage()">
+            <option value="en">English</option>
+            <option value="dz">Dzongkha</option>
+        </select>
+    </div>
+
+            <label>
+                <input type="checkbox">
+                Enable notifications
+            </label>
+
+            <hr>
+
+            <h3>Account</h3>
+            <a href="profile.html">Edit Profile →</a>
+        </div>
+    </details>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="counsellor-hero">
+
+            <span>YOU DON'T HAVE TO DO IT ALONE</span>
+
+            <h1>
+                A Little Help Can
+                Make a Difference.
+            </h1>
+
+            <p>
+                Sometimes, talking to someone who understands
+                can make things a little easier. Find professional
+                mental health support and discover people who
+                are willing to listen.
+            </p>
+
+            <a href="#professionals" class="counsellor-btn">
+                Meet the Professionals →
+            </a>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="counsellor-intro">
+
+            <span>FIND THE SUPPORT YOU NEED</span>
+
+            <h2>
+                You Deserve to Be Heard.
+            </h2>
+
+            <p>
+                Seeking help is not a sign of weakness.
+                Whether you are struggling with stress,
+                anxiety, personal difficulties or if you just
+                need someone to talk to, professional
+                support is available.
+            </p>
+
+        </section>
+
+
+        <!-- PROFESSIONALS -->
+        <section class="professionals" id="professionals">
+
+            <div class="professional-heading">
+
+                <span>MEET THE PROFESSIONALS</span>
+
+                <h2>
+                    People Who Can Help.
+                </h2>
+
+                <p>
+                    Learn about mental health professionals
+                    and their contributions to counselling
+                    and mental wellbeing in Bhutan.
+                </p>
+
+            </div>
+
+
+            <div class="professional-container">
+
+                <!-- PROFESSIONAL 1 -->
+                <div class="professional-card">
+
+                    <div class="professional-avatar">
+                        DN
+                    </div>
+
+                    <span class="profession-tag">
+                        PSYCHIATRIST
+                    </span>
+
+                    <h3>Dr. Damber Kumar Nirola</h3>
+
+                    <p>
+                        A psychiatrist associated with the
+                        Department of Psychiatry at
+                        Jigme Dorji Wangchuck National
+                        Referral Hospital.
+                    </p>
+
+                    <div class="professional-details">
+                        <strong>Area of Work</strong>
+                        <p>
+                            Psychiatric assessment,
+                            mental health treatment and
+                            professional guidance.
+                        </p>
+                    </div>
+
+                    <a href="https://counselingbhutan.com/leadership"
+                       target="_blank">
+                        View Professional Profile →
+                    </a>
+
+                </div>
+
+
+                <!-- PROFESSIONAL 2 -->
+                <div class="professional-card">
+
+                    <div class="professional-avatar">
+                        TD
+                    </div>
+
+                    <span class="profession-tag">
+                        COUNSELLING
+                    </span>
+
+                    <h3>Tshering Dolkar</h3>
+
+                    <p>
+                        A certified counselling professional
+                        with a master's degree in
+                        counselling psychology.
+                    </p>
+
+                    <div class="professional-details">
+                        <strong>Area of Work</strong>
+                        <p>
+                            Counselling psychology,
+                            mental health awareness and
+                            professional development.
+                        </p>
+                    </div>
+
+                    <a href="https://counselingbhutan.com/leadership"
+                       target="_blank">
+                        View Professional Profile →
+                    </a>
+
+                </div>
+
+
+                <!-- PROFESSIONAL 3 -->
+                <div class="professional-card">
+
+                    <div class="professional-avatar">
+                        DD
+                    </div>
+
+                    <span class="profession-tag">
+                        COUNSELLING & RESEARCH
+                    </span>
+
+                    <h3>Dechen Doma</h3>
+
+                    <p>
+                        A counselling academic associated
+                        with Samtse College of Education,
+                        specialising in contemplative
+                        counselling education and research.
+                    </p>
+
+                    <div class="professional-details">
+                        <strong>Area of Work</strong>
+                        <p>
+                            Counselling education,
+                            mindfulness and research.
+                        </p>
+                    </div>
+
+                    <a href="https://counselingbhutan.com/leadership"
+                       target="_blank">
+                        View Professional Profile →
+                    </a>
+
+                </div>
+
+            </div>
+
+            <p class="verification-note">
+                Professional information is based on publicly
+                available profiles. Please check the linked
+                sources for current roles and availability.
+            </p>
+
+        </section>
+
+
+        <!-- SUPPORT SECTION -->
+        <section class="support-section">
+
+            <span>NEED SOMEONE TO TALK TO?</span>
+
+            <h2>
+                Professional Support in Bhutan.
+            </h2>
+
+            <p>
+                You can also reach out to established mental
+                health organisations in Bhutan for counselling,
+                guidance and professional assistance.
+            </p>
+
+            <div class="support-card">
+
+                <div class="support-icon"></div>
+
+                <h3>The PEMA Secretariat</h3>
+
+                <p>
+                    The PEMA provides mental health and
+                    psychosocial support services, including
+                    counselling and referrals to appropriate
+                    services.
+                </p>
+
+                <div class="support-contact">
+                    <p><strong>Helpline:</strong> 1098</p>
+                    <p><strong>Available:</strong> 24 hours, 7 days a week</p>
+                    <p><strong>Email:</strong> helpline@thepema.gov.bt</p>
+                </div>
+
+                <a href="https://thepema.gov.bt/appointment/"
+                   target="_blank"
+                   class="support-btn">
+                    Get Support →
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+
+        <h2>Eirene</h2>
+
+        <p>A place where you will be heard.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="learn.html">Resources</a>
+            <a href="community.html">Community</a>
+            <a href="counsellors.html">Support</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <hr>
+
+        <div class="credits">
+
+            <h3>Credits</h3>
+
+            <p><strong>Website Designer:</strong> Tashi Tsoyang</p>
+            <p><strong>Images:</strong> Respective image owners</p>
+            <p><strong>Music:</strong> Vivinos </p>
+            <p><strong>Development:</strong> HTML and CSS, Visual Studio Code</p>
+
+        </div>
+
+        <hr>
+
+        <p>© 2026 Eirene. All rights reserved.</p>
+        <p>Designed by Tashi Tsoyang</p>
+
+    </footer>
+
+</body>
+</html>
+

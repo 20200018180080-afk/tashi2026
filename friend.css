@@ -1,0 +1,370 @@
+
+/* COMMUNITY HERO */
+
+.community-hero {
+    text-align: center;
+    padding: 100px 9%;
+    background: linear-gradient(135deg, #F6F7F0, #E6F1E3);
+}
+
+.community-hero > span,
+.share-heading > span,
+.posts-heading > span {
+    color: #789477;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.community-hero h1 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    color: #354638;
+    margin: 20px 0;
+}
+
+.community-hero p {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    color: #788478;
+    font-size: 21px;
+    line-height: 1.9;
+}
+
+.community-btn {
+    display: inline-block;
+    background: #789477;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.community-btn:hover {
+    background: #405B45;
+    transform: translateY(-3px);
+}
+
+/* REMINDER */
+
+.community-reminder {
+    text-align: center;
+    padding: 65px 10%;
+    background: #E3EFDF;
+}
+
+.community-reminder h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #405B45;
+    margin-bottom: 18px;
+}
+
+.community-reminder p {
+    max-width: 850px;
+    margin: auto;
+    color: #788478;
+    font-size: 20px;
+    line-height: 1.9;
+}
+
+/* SHARE SECTION */
+
+.share-section {
+    padding: 85px 9%;
+}
+
+.share-heading,
+.posts-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.share-heading h2,
+.posts-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #354638;
+    margin: 15px 0;
+}
+
+.share-heading p,
+.posts-heading p {
+    color: #788478;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+/* POST FORM */
+
+.post-form {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border: 1px solid #E5E8DF;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(53,70,56,0.06);
+}
+
+.post-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.post-form label {
+    color: #405B45;
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.post-form input:not([type="checkbox"]),
+.post-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #DCE5D9;
+    border-radius: 10px;
+    background: #FAFBF7;
+    font-family: inherit;
+    font-size: 16px;
+    color: #354638;
+    outline: none;
+}
+
+.post-form input:focus,
+.post-form textarea:focus {
+    border-color: #789477;
+}
+
+.post-form textarea {
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.post-form .anonymous-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.anonymous-option input {
+    width: 19px;
+    height: 19px;
+    accent-color: #789477;
+}
+
+.post-form button {
+    margin-top: 25px;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #789477;
+    color: white;
+    font-family: inherit;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.post-form button:hover {
+    background: #405B45;
+    transform: translateY(-2px);
+}
+
+.privacy-note {
+    color: #899589;
+    font-size: 13px;
+    margin-top: 18px;
+    text-align: center;
+}
+
+/* POSTS SECTION */
+
+.posts-section {
+    padding: 85px 9%;
+    background: #F1F4EB;
+}
+
+#postsContainer {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* POST CARDS */
+
+.post-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    border: 1px solid #E5E8DF;
+    box-shadow: 0 5px 20px rgba(53,70,56,0.05);
+    transition: 0.3s;
+}
+
+.post-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(53,70,56,0.09);
+}
+
+.post-top {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.post-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #E3EFDF;
+    color: #789477;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.post-top h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #405B45;
+}
+
+.post-top small {
+    color: #899589;
+    font-size: 14px;
+}
+
+.post-card > h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #405B45;
+    margin-bottom: 12px;
+}
+
+.post-card > p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #788478;
+    margin-bottom: 22px;
+}
+
+/* LIKE BUTTON */
+
+.like-btn {
+    padding: 10px 18px;
+    border-radius: 25px;
+    border: 1px solid #DCE5D9;
+    background: #F6F7F0;
+    color: #789477;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.like-btn:hover {
+    background: #E3EFDF;
+}
+
+.like-btn.liked {
+    background: #E3EFDF;
+    color: #405B45;
+    border-color: #789477;
+}
+
+/* ENDING */
+
+.community-ending {
+    text-align: center;
+    padding: 80px 20px;
+    background: #E3EFDF;
+}
+
+.community-ending h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: #405B45;
+    margin-bottom: 15px;
+}
+
+.community-ending p {
+    font-size: 20px;
+    color: #788478;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .community-hero {
+        padding: 65px 7%;
+    }
+
+    .community-hero h1 {
+        font-size: 38px;
+    }
+
+    .community-hero p {
+        font-size: 17px;
+    }
+
+    .community-reminder {
+        padding: 50px 7%;
+    }
+
+    .community-reminder h2 {
+        font-size: 29px;
+    }
+
+    .community-reminder p {
+        font-size: 17px;
+    }
+
+    .share-section,
+    .posts-section {
+        padding: 55px 6%;
+    }
+
+    .share-heading h2,
+    .posts-heading h2 {
+        font-size: 32px;
+    }
+
+    .share-heading p,
+    .posts-heading p {
+        font-size: 16px;
+    }
+
+    .post-form {
+        padding: 25px 20px;
+    }
+
+    .post-card {
+        padding: 25px 20px;
+    }
+
+    .post-card > h2 {
+        font-size: 23px;
+    }
+
+    .post-card > p {
+        font-size: 16px;
+    }
+
+    .community-ending h2 {
+        font-size: 30px;
+    }
+}
+nav{
+    color:#789477;
+}

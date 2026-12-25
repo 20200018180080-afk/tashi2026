@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Donations | Eirene</title>
+
+    <link rel="stylesheet" href="t.css">
+    <link rel="stylesheet" href="money.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="logo">
+            <img src="images/images (1).png" alt="Eirene Logo">
+            <span>Eirene</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+            <a href="community.html">Community</a>
+            <a href="counsellors.html">Counsellors</a>
+            <a href="donation.html" class="active">Donations</a>
+            <details class="settings-menu">
+        <summary class="settings">⚙ Settings</summary>
+
+        <div class="settings-content">
+            <h2>Settings</h2>
+
+            <h3>Background Music</h3>
+            <audio controls loop>
+                <source src="./bg.mp3" type="audio/mpeg">
+            </audio>
+
+            <hr>
+
+            <h3>Appearance</h3>
+            
+        <div class="language-setting">
+        <label for="language"> Language:</label>
+        <select id="language" onchange="changeLanguage()">
+            <option value="en">English</option>
+            <option value="dz">Dzongkha</option>
+        </select>
+    </div>
+
+            <label>
+                <input type="checkbox">
+                Enable notifications
+            </label>
+
+            <hr>
+
+            <h3>Account</h3>
+            <a href="profile.html">Edit Profile →</a>
+        </div>
+    </details>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="donation-hero">
+
+            <span>Deeds of giving are the very foundations of the world </span>
+
+            <h1>Be a Part of the Change.</h1>
+
+            <p>
+                Every donation, no matter how small,
+                can help spread awareness and create a
+                more supportive environment for mental
+                health in Bhutan.
+            </p>
+
+        </section>
+        <section class="donation-info">
+
+            <h2>Why You Should Donate</h2>
+
+            <p>
+                Mental health deserves attention, understanding
+                and support. Your generosity can help encourage
+                support, raise awareness and remind
+                people that they are not alone.
+            </p>
+        </section>
+        <section class="donation-section">
+
+            <div class="donation-card">
+
+                <span class="donation-label">MAKE A DIFFERENCE</span>
+
+                <h2>Choose Your Contribution</h2>
+
+                <p>
+                    Select an amount you would like to contribute.
+                    Every little bit counts.
+                </p>
+
+                <form id="donationForm">
+
+                    <div class="amount-options">
+
+                        <label>
+                            <input type="radio" name="amount" value="50">
+                            <span>Nu. 50</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="amount" value="100">
+                            <span>Nu. 100</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="amount" value="200">
+                            <span>Nu. 200</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="amount" value="500">
+                            <span>Nu. 500</span>
+                        </label>
+
+                    </div>
+
+                    <label for="customAmount">
+                        Or enter a custom amount
+                    </label>
+
+                    <input
+                        type="number"
+                        id="customAmount"
+                        placeholder="Enter amount in Nu."
+                        min="1"
+                    >
+
+                    <p class="demo-note">
+                        * This is a demonstration only.
+                        No actual money will be collected.
+                    </p>
+
+                    <button type="submit">
+                        Donate Now →
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- SUCCESS MESSAGE -->
+        <div id="successMessage" class="success-message">
+
+            <div class="success-card">
+
+                <div class="success-icon">✓</div>
+
+                <h2>Thank You!</h2>
+
+                <p id="thankYouText">
+                    Your contribution has been recorded.
+                </p>
+
+                <h3>Transaction Complete!</h3>
+
+                <p>
+                    Your kindness makes a difference.
+                    Thank you for supporting Eirene.
+                </p>
+
+                <button onclick="closeMessage()">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- CLOSING -->
+        <section class="donation-ending">
+
+            <h2>Kindness Goes a Long Way.</h2>
+
+            <p>
+                Together, we can build a world where
+                everyone feels heard, understood and supported.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script>
+
+        const form = document.getElementById("donationForm");
+
+        const successMessage =
+            document.getElementById("successMessage");
+
+        const thankYouText =
+            document.getElementById("thankYouText");
+
+        const customAmount =
+            document.getElementById("customAmount");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const selected =
+                document.querySelector('input[name="amount"]:checked');
+
+            let amount = customAmount.value || (selected && selected.value);
+
+            if (!amount || Number(amount) <= 0) {
+                alert("Please select or enter a donation amount.");
+                return;
+            }
+
+            if (!Number.isFinite(Number(amount))) {
+                alert("Please enter a valid amount.");
+                return;
+            }
+
+            thankYouText.textContent =
+                "Your demo contribution of Nu. " +
+                Number(amount).toLocaleString("en-IN") +
+                " has been recorded.";
+
+            successMessage.style.display = "flex";
+
+            form.reset();
+
+        });
+
+        function closeMessage() {
+            successMessage.style.display = "none";
+        }
+
+        customAmount.addEventListener("input", function() {
+            if (customAmount.value) {
+                document.querySelectorAll(
+                    'input[name="amount"]'
+                ).forEach(option => option.checked = false);
+            }
+        });
+
+    </script>
+<footer>
+
+        <h2>Eirene</h2>
+
+        <p>A place where you will be heard.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="learn.html">Resources</a>
+            <a href="community.html">Community</a>
+            <a href="counsellors.html">Support</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <hr>
+<div class="credits">
+
+    <h3>Credits</h3>
+
+    <p><strong>Website Designer:</strong> Tashi Tsoyang</p>
+
+    <p><strong>Images:</strong> Respective image owners</p>
+
+    <p><strong>Music:</strong> Vivinos</p>
+    
+    <p>Quotes: Mother Teresa </p>
+
+    <p><strong>Development:</strong> HTML and CSS, Visual Studio Code</p>
+</div>
+
+<hr>
+
+<p>© 2026 Eirene. All rights reserved.</p>
+<p>Designed by Tashi Tsoyang</p>
+</footer>
+
+</body>
+</html>

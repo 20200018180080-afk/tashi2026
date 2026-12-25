@@ -1,0 +1,413 @@
+
+.counsellor-hero {
+    text-align: center;
+    padding: 100px 9%;
+    background: linear-gradient(135deg, #F6F7F0, #E6F1E3);
+}
+
+.counsellor-hero > span,
+.counsellor-intro > span,
+.professional-heading > span,
+.support-section > span {
+    color: #789477;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.counsellor-hero h1 {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1.2;
+    color: #354638;
+    max-width: 900px;
+    margin: 25px auto;
+}
+
+.counsellor-hero p {
+    max-width: 800px;
+    margin: 0 auto 30px;
+    color: #788478;
+    font-size: 21px;
+    line-height: 1.9;
+}
+
+.counsellor-btn,
+.support-btn {
+    display: inline-block;
+    padding: 15px 28px;
+    background: #789477;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.counsellor-btn:hover,
+.support-btn:hover {
+    background: #405B45;
+    transform: translateY(-3px);
+}
+
+
+/* INTRODUCTION */
+
+.counsellor-intro {
+    text-align: center;
+    padding: 85px 10%;
+}
+
+.counsellor-intro h2 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    color: #354638;
+    margin: 18px 0;
+}
+
+.counsellor-intro p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 20px;
+    line-height: 1.9;
+    color: #788478;
+}
+
+
+/* PROFESSIONALS */
+
+.professionals {
+    padding: 85px 9%;
+    background: #F1F4EB;
+}
+
+.professional-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 50px;
+}
+
+.professional-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    color: #354638;
+    margin: 18px 0;
+}
+
+.professional-heading p {
+    font-size: 20px;
+    line-height: 1.8;
+    color: #788478;
+}
+
+
+/* PROFESSIONAL CARDS */
+
+.professional-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.professional-card {
+    background: white;
+    padding: 35px 28px;
+    border-radius: 20px;
+    border: 1px solid #E5E8DF;
+    box-shadow: 0 8px 25px rgba(53,70,56,0.05);
+    transition: 0.3s;
+}
+
+.professional-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(64,91,69,0.12);
+}
+
+
+/* AVATAR */
+
+.professional-avatar {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #E3EFDF;
+    color: #526E54;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+
+/* TAGS */
+
+.profession-tag {
+    display: inline-block;
+    background: #E8EFE3;
+    color: #789477;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+
+/* CARD CONTENT */
+
+.professional-card h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #405B45;
+    margin-bottom: 15px;
+}
+
+.professional-card > p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #788478;
+    margin-bottom: 22px;
+}
+
+.professional-details {
+    padding: 18px;
+    background: #F6F7F0;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+.professional-details strong {
+    color: #405B45;
+    font-size: 16px;
+}
+
+.professional-details p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #788478;
+    margin-top: 8px;
+}
+
+.professional-card > a {
+    display: inline-block;
+    color: #789477;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.professional-card > a:hover {
+    color: #354638;
+}
+
+.verification-note {
+    text-align: center;
+    color: #899589;
+    font-size: 15px;
+    margin: 35px auto 0;
+    max-width: 800px;
+    line-height: 1.7;
+}
+
+
+/* SUPPORT SECTION */
+
+.support-section {
+    padding: 90px 9%;
+    text-align: center;
+}
+
+.support-section h2 {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    color: #354638;
+    margin: 18px 0;
+}
+
+.support-section > p {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #788478;
+}
+
+
+/* SUPPORT CARDS */
+
+.support-card {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 40px;
+    background: white;
+    border: 1px solid #E5E8DF;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(53,70,56,0.05);
+}
+
+.support-icon {
+    font-size: 45px;
+    color: #789477;
+    margin-bottom: 12px;
+}
+
+.support-card h3 {
+    font-family: Georgia, serif;
+    font-size: 29px;
+    color: #405B45;
+    margin-bottom: 15px;
+}
+
+.support-card > p {
+    color: #788478;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+.support-contact {
+    background: #F1F4EB;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.support-contact p {
+    color: #52634F;
+    font-size: 17px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+.support-btn {
+    margin-top: 12px;
+}
+
+
+/* REMINDER */
+
+.counsellor-reminder {
+    text-align: center;
+    padding: 80px 10%;
+    background: #E3EFDF;
+}
+
+.counsellor-reminder h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: #405B45;
+    margin-bottom: 20px;
+}
+
+.counsellor-reminder p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 20px;
+    line-height: 1.9;
+    color: #788478;
+}
+
+.counsellor-reminder h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #789477;
+    margin-top: 30px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+
+    .professional-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .counsellor-hero h1 {
+        font-size: 48px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .counsellor-hero {
+        padding: 65px 7%;
+    }
+
+    .counsellor-hero h1 {
+        font-size: 37px;
+    }
+
+    .counsellor-hero p {
+        font-size: 17px;
+    }
+
+    .counsellor-intro {
+        padding: 60px 7%;
+    }
+
+    .counsellor-intro h2,
+    .professional-heading h2,
+    .support-section h2 {
+        font-size: 31px;
+    }
+
+    .counsellor-intro p,
+    .professional-heading p,
+    .support-section > p {
+        font-size: 17px;
+    }
+
+    .professionals {
+        padding: 60px 6%;
+    }
+
+    .professional-container {
+        grid-template-columns: 1fr;
+    }
+
+    .professional-card {
+        padding: 28px;
+    }
+
+    .support-section {
+        padding: 60px 6%;
+    }
+
+    .support-card {
+        padding: 28px 20px;
+    }
+
+    .support-card h3 {
+        font-size: 24px;
+    }
+
+    .counsellor-reminder {
+        padding: 60px 7%;
+    }
+
+    .counsellor-reminder h2 {
+        font-size: 31px;
+    }
+
+    .counsellor-reminder p {
+        font-size: 17px;
+    }
+
+    .counsellor-reminder h3 {
+        font-size: 22px;
+    }
+
+}
+nav {
+    color: #788478;
+}

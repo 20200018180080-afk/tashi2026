@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<header>
+    <div class="logo">
+        <img src="images/images (1).png" alt="Eirene logo">
+        <span>Eirene</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+        <a href="community.html">Community</a>
+        <a href="counsellors.html">Counsellors</a>
+        <a href="donation.html">Donations</a>
+        
+ <details class = settings-wrapper>
+    <summary class="settings">⚙ Settings</summary>
+    <div class="settings-content">
+        <h2>Settings</h2>
+
+        <h3>Background Music</h3>
+        <audio controls loop>
+            <source src="./bg.mp3" type="audio/mpeg">
+        </audio>
+
+        <hr>
+
+        <h3>Appearance</h3>
+        
+        <div class="language-setting">
+        <label for="language"> Language:</label>
+        <select id="language" onchange="changeLanguage()">
+            <option value="en">English</option>
+            <option value="dz">Dzongkha</option>
+        </select>
+    </div>
+
+        <label>
+            <input type="checkbox">
+            Enable notifications
+        </label>
+
+        <hr>
+
+        <h3>Account</h3>
+        <a href="profile.html">Edit Profile →</a>
+    </div>
+</details>
+
+<!-- HEADER -->
+    </nav>
+</header>
+<body>
+    <link rel="stylesheet" href="t.css">
+    <link rel="stylesheet" href="a.css">
+    <main>
+
+        <!-- HERO -->
+        <section class="contact-hero">
+
+            <span class="contact-tagline">
+                We'd love to hear your opinions
+            </span>
+
+            <h1>Get in Touch.</h1>
+
+            <p>
+                Have a question, suggestion, or feedback about
+                Eirene? We'd be happy to hear from you.
+                Don't hesitate to reach out.
+            </p>
+
+        </section>
+
+        <!-- CONTACT CONTENT -->
+        <section class="contact-container">
+
+            <!-- CONTACT INFORMATION -->
+            <div class="contact-info">
+
+                <span class="contact-small-heading">
+                    LET'S CONNECT
+                </span>
+
+                <h2>We're Here to Listen.</h2>
+
+                <p class="info-description">
+                    Whether you have questions about the website
+                    or simply want to share your thoughts,
+                    feel free to contact us.
+                </p>
+
+                <div class="info-item">
+                    <h3>✉ Email Us</h3>
+                    <p>202.00018.18.0080@education.gov.bt</p>
+                </div>
+
+                <div class="info-item">
+                    <h3>Phone Number</h3>
+                    <p>77XXXXXX</p>
+                </div>
+
+                <div class="contact-note">
+                    Your thoughts and feedback help us make
+                    Eirene a better place.
+                </div>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form">
+
+                <span class="contact-small-heading">
+                    SEND US A MESSAGE
+                </span>
+                <form action="#" method="post">
+
+                    <label for="name">Your Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                    <label for="subject">Subject</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="What is this about?"
+                    >
+
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Send Message →
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- CLOSING -->
+        <section class="contact-closing">
+
+            <h2>Every Voice Matters.</h2>
+
+            <p>
+                Thank you for being a part of Eirene.
+                Remember, you deserve to be heard.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Eirene</h2>
+
+        <p>A place where you will be heard.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="learn.html">Resources</a>
+            <a href="community.html">Community</a>
+            <a href="counsellors.html">Support</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <hr>
+
+        <div class="credits">
+
+            <h3>Credits</h3>
+
+            <p><strong>Website Designer:</strong> Tashi Tsoyang</p>
+            <p><strong>Images:</strong> Respective image owners</p>
+            <p><strong>Music:</strong> Vivinos </p>
+            <p><strong>Development:</strong> HTML and CSS, Visual Studio Code</p>
+
+        </div>
+
+        <hr>
+
+        <p>© 2026 Eirene. All rights reserved.</p>
+        <p>Designed by Tashi Tsoyang</p>
+
+    </footer>
+
+</body>
+</html>

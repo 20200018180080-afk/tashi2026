@@ -1,0 +1,307 @@
+
+/* DONATION HERO */
+
+.donation-hero {
+    text-align: center;
+    padding: 95px 10%;
+    background: linear-gradient(135deg, #F6F7F0, #E6F1E3);
+}
+
+.donation-hero span,
+.donation-label {
+    color: #789477;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.donation-hero h1 {
+    font-family: Georgia, serif;
+    font-size: 58px;
+    color: #354638;
+    margin: 20px 0;
+}
+
+.donation-hero p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 21px;
+    line-height: 1.9;
+    color: #788478;
+}
+
+/* DONATION INFORMATION */
+
+.donation-info {
+    max-width: 950px;
+    margin: 75px auto;
+    padding: 0 35px;
+    text-align: center;
+}
+
+.donation-info h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #405B45;
+    margin-bottom: 20px;
+}
+
+.donation-info p {
+    font-size: 21px;
+    line-height: 1.9;
+    color: #788478;
+}
+
+/* DONATION CARD */
+
+.donation-section {
+    padding: 65px 20px;
+    background-color: #EAF1E6;
+}
+
+.donation-card {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 55px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(53,70,56,0.08);
+    text-align: center;
+}
+
+.donation-card h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #405B45;
+    margin: 15px 0;
+}
+
+.donation-card > p {
+    font-size: 19px;
+    color: #788478;
+    margin-bottom: 30px;
+}
+
+/* AMOUNT OPTIONS */
+
+.amount-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.amount-options label {
+    margin: 0;
+    cursor: pointer;
+}
+
+.amount-options input {
+    display: none;
+}
+
+.amount-options span {
+    display: block;
+    padding: 20px;
+    border: 2px solid #DCE5D9;
+    border-radius: 13px;
+    color: #526E54;
+    font-size: 21px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.amount-options input:checked + span {
+    background: #789477;
+    color: white;
+    border-color: #789477;
+}
+
+.amount-options span:hover {
+    background: #E6F0E3;
+    border-color: #789477;
+}
+
+/* CUSTOM AMOUNT */
+
+.donation-card form > label {
+    display: block;
+    text-align: left;
+    font-size: 17px;
+    color: #405B45;
+    margin-bottom: 10px;
+}
+
+#customAmount {
+    width: 100%;
+    padding: 17px;
+    border: 1px solid #DCE5D9;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 17px;
+    background: #FAFBF7;
+    outline: none;
+}
+
+#customAmount:focus {
+    border-color: #789477;
+}
+
+.demo-note {
+    color: #899589;
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+/* DONATE BUTTON */
+
+.donation-card button {
+    width: 100%;
+    padding: 17px;
+    background: #789477;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 19px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.donation-card button:hover {
+    background: #405B45;
+    transform: translateY(-3px);
+}
+
+/* SUCCESS POPUP */
+
+.success-message {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(35,55,39,0.65);
+    z-index: 999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.success-card {
+    background: #FFFDF8;
+    width: 100%;
+    max-width: 500px;
+    padding: 45px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    background: #E3EFDF;
+    color: #526E54;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    font-size: 40px;
+}
+
+.success-card h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #405B45;
+    margin: 20px 0;
+}
+
+.success-card h3 {
+    color: #789477;
+    margin: 20px 0 10px;
+}
+
+.success-card p {
+    color: #788478;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.success-card button {
+    margin-top: 25px;
+    padding: 13px 35px;
+    background: #789477;
+    color: white;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ENDING */
+
+.donation-ending {
+    text-align: center;
+    padding: 75px 20px;
+    background: #F1F4EB;
+}
+
+.donation-ending h2 {
+    font-family: Georgia, serif;
+    color: #405B45;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.donation-ending p {
+    color: #788478;
+    font-size: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .donation-hero {
+        padding: 65px 7%;
+    }
+
+    .donation-hero h1 {
+        font-size: 39px;
+    }
+
+    .donation-hero p {
+        font-size: 17px;
+    }
+
+    .donation-info h2 {
+        font-size: 30px;
+    }
+
+    .donation-info p {
+        font-size: 17px;
+    }
+
+    .donation-card {
+        padding: 30px 22px;
+    }
+
+    .donation-card h2 {
+        font-size: 28px;
+    }
+
+    .amount-options {
+        gap: 10px;
+    }
+
+    .amount-options span {
+        padding: 15px 8px;
+        font-size: 17px;
+    }
+
+    .success-card {
+        padding: 30px 20px;
+    }
+}
+nav {
+    color:#789477;
+}

@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Community | Eirene</title>
+
+    <link rel="stylesheet" href="t.css">
+    <link rel="stylesheet" href="friend.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="logo">
+            <img src="images/images (1).png" alt="Eirene Logo">
+            <span>Eirene</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+            <a href="community.html" class="active">Community</a>
+            <a href="counsellors.html">Counsellors</a>
+            <a href="donation.html">Donations</a>
+    <details class = settings-wrapper>
+    <summary class="settings">⚙ Settings</summary>
+
+    <div class="settings-content">
+        <h2>Settings</h2>
+
+        <h3>Background Music</h3>
+        <audio controls loop>
+            <source src="./bg.mp3" type="audio/mpeg">
+        </audio>
+
+        <hr>
+
+        <h3>Appearance</h3>
+        
+        <div class="language-setting">
+        <label for="language"> Language:</label>
+        <select id="language" onchange="changeLanguage()">
+            <option value="en">English</option>
+            <option value="dz">Dzongkha</option>
+        </select>
+        <label>
+            <input type="checkbox">
+            Enable notifications
+        </label>
+
+        <hr>
+
+        <h3>Account</h3>
+        <a href="profile.html">Edit Profile> </a>
+    </div>
+</details>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="community-hero">
+
+            <span>YOU ARE NOT ALONE</span>
+
+            <h1>A Space to Share and Connect.</h1>
+
+            <p>
+                Everyone has a story that is worth telling.
+                Share your experiences, listen to others,
+                and find comfort in knowing that someone
+                out there understands what you're going through.
+            </p>
+
+            <a href="#share" class="community-btn">
+                Share Your Story →
+            </a>
+
+        </section>
+        <section class="community-reminder">
+
+            <h2>A Little Reminder</h2>
+
+            <p>
+                You don't have to have everything figured out.
+                Nor do you have to pretend to be okay.
+                This is a space where your feelings matter
+                and your experiences deserve to be heard.
+            </p>
+
+        </section>
+        <section class="share-section" id="share">
+
+            <div class="share-heading">
+                <span>YOUR VOICE MATTERS</span>
+                <h2>Share Your Story</h2>
+
+                <p>
+                    Whether it's a small achievement, a difficult
+                    experience, or simply something on your mind,
+                    we're here to listen.
+                </p>
+            </div>
+
+            <div class="post-form">
+
+                <form id="postForm">
+
+                    <label for="postName">Your Name</label>
+
+                    <input
+                        type="text"
+                        id="postName"
+                        placeholder="Enter your name"
+                    >
+
+                    <label class="anonymous-option">
+                        <input type="checkbox" id="anonymous">
+                        Post anonymously
+                    </label>
+
+                    <label for="postTitle">Give your post a title</label>
+
+                    <input
+                        type="text"
+                        id="postTitle"
+                        placeholder="What's on your mind?"
+                        required
+                    >
+
+                    <label for="postContent">Your Experience</label>
+
+                    <textarea
+                        id="postContent"
+                        rows="5"
+                        placeholder="Write your story here..."
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Share Post →
+                    </button>
+
+                    <p class="privacy-note">
+                        Please avoid sharing personal information 
+                        that could identify you or others.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- COMMUNITY POSTS -->
+        <section class="posts-section">
+
+            <div class="posts-heading">
+                <span>COMMUNITY VOICES</span>
+                <h2>Stories From Our Community</h2>
+
+                <p>
+                    Different experiences, different journeys,
+                    but a reminder that none of us have to
+                    face everything alone.
+                </p>
+            </div>
+
+            <div id="postsContainer">
+
+                <!-- SAMPLE POST 1 -->
+                <article class="post-card">
+
+                    <div class="post-top">
+                        <span class="post-avatar"></span>
+                        <div>
+                            <h3>Anonymous</h3>
+                            <small>A reminder to keep going</small>
+                        </div>
+                    </div>
+
+                    <h2>One Day at a Time.</h2>
+
+                    <p>
+                        Sometimes I feel like I'm falling behind
+                        everyone else. But lately I've been learning
+                        that everyone has their own pace.
+                        I don't need to have everything figured out
+                        rn.
+                    </p>
+
+                    <button class="like-btn" type="button">
+                        ♡ <span>0</span> Likes
+                    </button>
+
+                </article>
+
+                <!-- SAMPLE POST 2 -->
+                <article class="post-card">
+
+                    <div class="post-top">
+
+                        <div>
+                            <h3>Anonymous</h3>
+                            <small>Finding little joys</small>
+                        </div>
+                    </div>
+
+                    <h2>Small Things Matter.</h2>
+
+                    <p>
+                        I've started appreciating little things.
+                        A good conversation, a quiet afternoon,
+                        or even just getting out of bed on a
+                        difficult day. Sometimes that's enough.
+                    </p>
+
+                    <button class="like-btn" type="button">
+                        ♡ <span>0</span> Likes
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Eirene</h2>
+
+        <p>A place where you will be heard.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="learn.html">Resources</a>
+            <a href="community.html">Community</a>
+            <a href="counsellors.html">Support</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <hr>
+
+        <div class="credits">
+
+            <h3>Credits</h3>
+
+            <p>Website Designer: Tashi Tsoyang</p>
+            <p>Images: Respective image owners</p>
+            <p>Music: Toby Fox</p>
+            <p>Development: HTML and CSS, Visual Studio Code</p>
+
+        </div>
+
+        <hr>
+
+        <p>© 2026 Eirene. All rights reserved.</p>
+        <p>Designed by Tashi Tsoyang</p>
+
+    </footer>
+
+    <script>
+
+        const postForm = document.getElementById("postForm");
+        const postsContainer = document.getElementById("postsContainer");
+        const anonymous = document.getElementById("anonymous");
+        const postName = document.getElementById("postName");
+
+        // Anonymous option
+        anonymous.addEventListener("change", function() {
+            postName.disabled = anonymous.checked;
+
+            if (anonymous.checked) {
+                postName.value = "";
+            }
+        });
+
+        // Create a post
+        postForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const title = document.getElementById("postTitle").value.trim();
+            const content = document.getElementById("postContent").value.trim();
+
+            const name = anonymous.checked
+                ? "Anonymous"
+                : postName.value.trim();
+
+            if (!anonymous.checked && !name) {
+                alert("Please enter your name or choose anonymous posting.");
+                return;
+            }
+
+            if (!title || !content) {
+                alert("Please complete your post.");
+                return;
+            }
+
+            const article = document.createElement("article");
+            article.className = "post-card";
+
+            const top = document.createElement("div");
+            top.className = "post-top";
+
+            const avatar = document.createElement("span");
+            avatar.className = "post-avatar";
+            avatar.textContent = "♡";
+
+            const userInfo = document.createElement("div");
+
+            const username = document.createElement("h3");
+            username.textContent = name;
+
+            const subtitle = document.createElement("small");
+            subtitle.textContent = "Community member";
+
+            userInfo.append(username, subtitle);
+            top.append(avatar, userInfo);
+
+            const heading = document.createElement("h2");
+            heading.textContent = title;
+
+            const paragraph = document.createElement("p");
+            paragraph.textContent = content;
+
+            const likeButton = document.createElement("button");
+            likeButton.className = "like-btn";
+            likeButton.type = "button";
+            likeButton.innerHTML = "♡ <span>0</span> Likes";
+
+            article.append(top, heading, paragraph, likeButton);
+
+            postsContainer.prepend(article);
+
+            postForm.reset();
+            postName.disabled = false;
+
+            article.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+        });
+
+        // Like buttons
+        document.addEventListener("click", function(event) {
+
+            const button = event.target.closest(".like-btn");
+
+            if (!button) return;
+
+            const count = button.querySelector("span");
+            const liked = button.classList.toggle("liked");
+
+            let likes = Number(count.textContent);
+
+            likes += liked ? 1 : -1;
+
+            count.textContent = likes;
+
+            button.firstChild.textContent = liked ? "♥ " : "♡ ";
+
+        });
+
+    </script>
+
+</body>
+</html>
